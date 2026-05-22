@@ -1,0 +1,64 @@
+date,description,amount,type
+2025-01-03,Salary payment from Acme Ltd,250000,credit
+2025-01-04,Shoprite Supermarket Lekki,12500,debit
+2025-01-05,Uber ride to Victoria Island,3200,debit
+2025-01-06,KFC Maryland Mall,6800,debit
+2025-01-07,MTN Data Bundle 10GB,5000,debit
+2025-01-08,DSTV Monthly Subscription,8900,debit
+2025-01-10,Domino's Pizza Ikeja,7500,debit
+2025-01-11,Transfer to savings - Cowrywise,30000,debit
+2025-01-12,Bolt ride home,2100,debit
+2025-01-14,Shoprite Grocery Shopping,18700,debit
+2025-01-15,EKEDC Electricity Token,15000,debit
+2025-01-16,Freelance payment - UI Design,75000,credit
+2025-01-17,Pharmacy Drugs and Vitamins,4500,debit
+2025-01-18,Netflix Subscription,5000,debit
+2025-01-20,Restaurant dinner at Cactus,22000,debit
+2025-01-21,Petrol station fuel,18000,debit
+2025-01-22,Airtel Airtime Recharge,2000,debit
+2025-01-24,Jumia Shopping - Shoes,35000,debit
+2025-01-26,Transfer from brother,20000,credit
+2025-01-27,Uber ride to airport,12000,debit
+2025-01-28,Medical test at clinic,8500,debit
+2025-01-30,Spotify Premium,3500,debit
+2025-02-01,Salary payment from Acme Ltd,250000,credit
+2025-02-02,Shoprite Grocery Run,21000,debit
+2025-02-03,Bolt ride to office,1800,debit
+2025-02-05,Café Neo Coffee Ikeja,4200,debit
+2025-02-06,Glo Data Subscription,3500,debit
+2025-02-07,Hospital Consultation Fee,10000,debit
+2025-02-08,DSTV Monthly Subscription,8900,debit
+2025-02-10,Uber Eats Food Delivery,9500,debit
+2025-02-12,Transfer to savings - PiggyBank,40000,debit
+2025-02-13,Bakery Birthday Cake,8000,debit
+2025-02-14,Valentine Dinner Restaurant,35000,debit
+2025-02-15,Freelance payment - Logo Design,45000,credit
+2025-02-16,IKEDC Electricity Token,12000,debit
+2025-02-18,Jumia Shopping - Electronics,85000,debit
+2025-02-20,Petrol Station Fuel,18000,debit
+2025-02-21,Book purchase online - Education,6500,debit
+2025-02-22,Uber ride,3400,debit
+2025-02-24,Shoprite Weekend Shopping,14500,debit
+2025-02-26,Pharmacy Cold Medicine,2800,debit
+2025-02-28,Netflix Subscription,5000,debit
+2025-03-01,Salary payment from Acme Ltd,250000,credit
+2025-03-03,Market Grocery Shopping,9800,debit
+2025-03-04,Bolt ride,2200,debit
+2025-03-05,Cowrywise Investment Transfer,50000,debit
+2025-03-06,MTN Data Bundle,5000,debit
+2025-03-07,Café Coffee,3800,debit
+2025-03-08,DSTV Subscription,8900,debit
+2025-03-10,Restaurant Lunch,14000,debit
+2025-03-12,Petrol Station,18000,debit
+2025-03-14,Training Course Online,25000,debit
+2025-03-15,Freelance payment - Web Dev,120000,credit
+2025-03-16,EKEDC Electricity,15000,debit
+2025-03-18,Hospital Lab Test,7500,debit
+2025-03-19,Uber ride to client,5500,debit
+2025-03-20,Konga Shopping,42000,debit
+2025-03-22,Airtel Airtime,3000,debit
+2025-03-24,Cinema Ticket,5500,debit
+2025-03-25,Grocery Market,12000,debit
+2025-03-27,Spotify Subscription,3500,debit
+2025-03-28,Pharmacy,3200,debit
+2025-03-30,Transfer to savings,30000,debit
